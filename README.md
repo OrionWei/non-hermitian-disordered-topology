@@ -157,7 +157,7 @@ P_t=\frac{1}{2\pi i}\oint_\Gamma(zI-D_t)^{-1}\,\mathrm{d}z.
 Preservation of spectral isolation throughout the homotopy, together with the requisite locality and Fredholm-index conditions, would imply
 
 ```math
-\boxed{\operatorname{Ch}(P_D)=\operatorname{Ch}(P_{\mathrm{eff}}).}
+\boxed{\mathrm{Ch}(P_D)=\mathrm{Ch}(P_{\mathrm{eff}})}
 ```
 
 The objective is to translate this topological stability argument into a quantitative sufficient criterion expressed in terms of the underlying disorder probability distribution.
@@ -169,7 +169,7 @@ Separately, I seek to establish whether, for a specified family of disorder dist
 Writing $`W`$ for a suitable measure of disorder strength and $`W_c`$ for the conjectured ensemble-dependent threshold, the proposed result would take the form
 
 ```math
-W>W_c\quad\Longrightarrow\quad\operatorname{Ch}(P_D)=0,
+W>W_c \quad\Longrightarrow\quad \mathrm{Ch}(P_D)=0
 ```
 
 within the regime in which the invariant remains well-defined.
