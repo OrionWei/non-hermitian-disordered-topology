@@ -160,7 +160,7 @@ Preservation of spectral isolation throughout the homotopy, together with the re
 \boxed{\mathrm{Ch}(P_D)=\mathrm{Ch}(P_{\mathrm{eff}})}
 ```
 
-The objective is to translate this topological stability argument into a quantitative sufficient criterion expressed in terms of the underlying disorder probability distribution.
+The objective is to translate this topological stability argument into a sufficient criterion expressed in terms of the disorder probability distribution.
 
 ### 4.2. An Upper Disorder Bound for Nontrivial Topology
 
