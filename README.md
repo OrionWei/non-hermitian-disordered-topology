@@ -105,6 +105,12 @@ These two independent computational frameworks allow the topological predictions
 
 ## 3. Numerical Findings and Emerging Questions (October–November)
 
+![Chern number versus disorder entropy](chern_vs_entropy.png)
+
+*Figure 1. Comparison of CPA predictions and real-space
+Chern-number estimates across different disorder
+distributions, parametrized by joint distribution entropy.*
+
 The CPA and real-space topological invariants agree in the weak-disorder regime.
 
 Across the tested disorder distributions, preliminary numerical results suggest:
